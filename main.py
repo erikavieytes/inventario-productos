@@ -1,7 +1,7 @@
-# ==============================================================================
-# TRABAJO PRÁCTICO INTEGRADOR - SISTEMA DE GESTIÓN DE INVENTARIO
+# =======================================================================================
+# TRABAJO PRÁCTICO INTEGRADOR - SISTEMA DE GESTIÓN DE INVENTARIO - ERIKA DANIELA VIEYTES
 # Curso: Iniciación a la Programación con Python - Talento Tech
-# ==============================================================================
+# =======================================================================================
 
 # 1. IMPORTACIÓN DE MÓDULOS
 import sqlite3
